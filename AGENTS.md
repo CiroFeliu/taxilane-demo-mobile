@@ -1,13 +1,13 @@
 # AGENTS.md
 
-Bookshelf is a small Kotlin Multiplatform app for Android and iOS, with Compose Multiplatform and its books in memory, used to demonstrate [ShogunAi](https://github.com/LuxionServer/ShogunAi): several agents working on it in parallel, each in its own worktree with its own Android emulator and iOS simulator.
+Bookshelf is a small Kotlin Multiplatform app for Android and iOS, with Compose Multiplatform and its books in memory, used to demonstrate [Taxilane](https://github.com/CiroFeliu/Taxilane): several agents working on it in parallel, each in its own worktree with its own Android emulator and iOS simulator.
 
 ## Working on a task
 
 - Tasks are in `tasks/`; each one says when it's done.
 - The shared code, UI included, is in `shared/src/commonMain`; its tests are in `shared/src/commonTest`. `androidApp/` and `iosApp/` only host it.
 - Run the tests with `./gradlew :shared:testAndroidHostTest`.
-- Check every change on both platforms, on the devices named by `ANDROID_SERIAL` and `IOS_SIMULATOR_UDID`. In a worktree created through ShogunAi, `shogun emulator start` and `shogun simulator start` start the worktree's own devices and print those variables; never use another device.
+- Check every change on both platforms, on the devices named by `ANDROID_SERIAL` and `IOS_SIMULATOR_UDID`. In a worktree created through Taxilane, `taxilane emulator start` and `taxilane simulator start` start the worktree's own devices and print those variables; never use another device.
 - Save one screenshot per platform in `screenshots/` (ignored by Git), named as the task says.
 
 ## Checking a change on Android
